@@ -133,8 +133,8 @@
   "0.1.3+beta.1+fabric.4039a8d": {
     "versionId": "UueJNiJn",
     "gameVersions": [
-      "1.21.5-rc2",
-      "1.21.5"
+      "1.21.5",
+      "1.21.5-rc2"
     ],
     "versionType": "beta",
     "datePublished": "2025-03-25T15:51:22.924166Z",
@@ -156,8 +156,8 @@
   "0.1.4+fabric.b88b7b4": {
     "versionId": "vNOezq1q",
     "gameVersions": [
-      "1.21.6-rc1",
-      "1.21.6"
+      "1.21.6",
+      "1.21.6-rc1"
     ],
     "versionType": "release",
     "datePublished": "2025-06-12T14:42:22.603933Z",
@@ -194,9 +194,9 @@
   "0.1.6+fabric.c25518a": {
     "versionId": "PV9KcrYQ",
     "gameVersions": [
-      "1.21.9",
       "1.21.10",
-      "1.21.11"
+      "1.21.11",
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2025-09-26T14:30:12.820383Z",
@@ -207,9 +207,9 @@
   "0.2.0+fabric.2b63825": {
     "versionId": "gYbHVCz8",
     "gameVersions": [
+      "26.1",
       "26.1-rc-2",
       "26.1-rc-3",
-      "26.1",
       "26.1.1",
       "26.1.2"
     ],
@@ -222,9 +222,9 @@
   "0.2.1+fabric.2b08348": {
     "versionId": "FuGn0NlI",
     "gameVersions": [
+      "26.2",
       "26.2-rc-1",
-      "26.2-rc-2",
-      "26.2"
+      "26.2-rc-2"
     ],
     "versionType": "release",
     "datePublished": "2026-06-12T08:43:55.700819Z",
@@ -301,8 +301,8 @@
   "0.3.0-alpha.0.4+26.3-rc-2": {
     "versionId": "z2JqNJyJ",
     "gameVersions": [
-      "26.3-rc-2",
-      "26.3"
+      "26.3",
+      "26.3-rc-2"
     ],
     "versionType": "alpha",
     "datePublished": "2026-09-12T09:16:24.024646Z",
@@ -342,5 +342,27 @@
     "filename": "ScalableLux-fabric-0.3.0-alpha.0.7-all.jar",
     "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/AodeMVa6/ScalableLux-fabric-0.3.0-alpha.0.7-all.jar",
     "sha512": "e3c098b5136101575fe852d7d967f1be1c29a26ec687118e01a3efcea9ea1b8367d3b3be63ab7fa5029c12b478dcd764ad362980317e998674ddad4e0573349f"
+  },
+  "0.3.0-alpha.0.7+26.3": {
+    "versionId": "Rk0njkTn",
+    "gameVersions": [
+      "26.3"
+    ],
+    "versionType": "alpha",
+    "datePublished": "2026-11-27T12:06:39.366059Z",
+    "filename": "ScalableLux-fabric-mc26.3-0.3.0-alpha.0.7-all.jar",
+    "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/Rk0njkTn/ScalableLux-fabric-mc26.3-0.3.0-alpha.0.7-all.jar",
+    "sha512": "22a176c9ef8b939b5692fb820e7b2f051fe8d35be3799aa27f352ffb24e3320db1463bcf5dce970d0e8a0d3cf09b7cf200b78476fb81556cb6c35f157bc616af"
+  },
+  "0.3.0-alpha.0.8+26.4-pre-1": {
+    "versionId": "clNe57kH",
+    "gameVersions": [
+      "26.4-pre-1"
+    ],
+    "versionType": "alpha",
+    "datePublished": "2026-11-27T12:22:04.962707Z",
+    "filename": "ScalableLux-fabric-mc26.4-pre-1-0.3.0-alpha.0.8-all.jar",
+    "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/clNe57kH/ScalableLux-fabric-mc26.4-pre-1-0.3.0-alpha.0.8-all.jar",
+    "sha512": "b4e695ac6dfa45ca4c63054989135abfdf8cfbfeb4d4b2a624b654e010c0047ecd631afba2039255eeb222da474ffb2877f76f1ce90fc782f994b9f77bbec51d"
   }
 }
