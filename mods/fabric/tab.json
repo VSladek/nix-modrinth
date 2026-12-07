@@ -130,5 +130,194 @@
     "filename": "fabric-tab-2.0.1.jar",
     "url": "https://cdn.modrinth.com/data/9J38edBm/versions/IPWOUiDh/fabric-tab-2.0.1.jar",
     "sha512": "d6450cede7c3297ccb469f5c8065fdc71c68957b7b4fdd55749068153096466f5cc6b9ae5fdeee17b0cd05b210d0bcfa459ceb7268c0f0db329587c2341bed88"
+  },
+  "2.1.0+1.21": {
+    "versionId": "ZWJxiEXV",
+    "gameVersions": [
+      "1.21",
+      "1.21.1",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8",
+      "1.21.9",
+      "1.21.10",
+      "1.21.11"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-27T00:03:10.820289Z",
+    "filename": "fabric-tab-2.1.0+mc1.21-1.21.11.jar",
+    "url": "https://cdn.modrinth.com/data/9J38edBm/versions/ZWJxiEXV/fabric-tab-2.1.0%2Bmc1.21-1.21.11.jar",
+    "sha512": "ed1616179a3ca89d72e334145f07a5a3724ae07cef2f9cff742a52750d84eeb5b1e28650297f456ca59cf4e361a53e2aa164d79842452596a3873940c4836485"
+  },
+  "2.1.0+26.1": {
+    "versionId": "chzd24kM",
+    "gameVersions": [
+      "26.1",
+      "26.1.1",
+      "26.1.2"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-27T00:03:16.076491Z",
+    "filename": "fabric-tab-2.1.0+mc26.1-26.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/9J38edBm/versions/chzd24kM/fabric-tab-2.1.0%2Bmc26.1-26.1.2.jar",
+    "sha512": "03f88e0764c646cda1aedc367a96cefcd9338aa46739bb0851d0ec56cd11970798f9e28d93cdc73549c4434a469eee5226429104122002e7aa53db651a00cbe4"
+  },
+  "2.1.0+26.2": {
+    "versionId": "3dWV2lb9",
+    "gameVersions": [
+      "26.2",
+      "26.3"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-27T00:03:16.966586Z",
+    "filename": "fabric-tab-2.1.0+mc26.2-26.3.jar",
+    "url": "https://cdn.modrinth.com/data/9J38edBm/versions/3dWV2lb9/fabric-tab-2.1.0%2Bmc26.2-26.3.jar",
+    "sha512": "465bb9cc87b17b0195eecbcc2443ca09e83d24c9644165b53d8de241e6797db473db2b0ffd470688efa40065549df5213cd50acdfc12433fe84beec5d1e9e3ef"
+  },
+  "2.2.0+1.16.5": {
+    "versionId": "MonCT9uE",
+    "gameVersions": [
+      "1.16.5"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-27T00:28:36.326219Z",
+    "filename": "fabric-tab-2.2.0+mc1.16.5.jar",
+    "url": "https://cdn.modrinth.com/data/9J38edBm/versions/MonCT9uE/fabric-tab-2.2.0%2Bmc1.16.5.jar",
+    "sha512": "6ec7e2a1ad5241d63095e9fd737c6fb9f3d888d379f9114f3c822e5bcc5567dfbe5321fb6976eb5eb54f262356b240ced00b6b6fc5bc13e028539f553e23d35e"
+  },
+  "2.2.0+1.18": {
+    "versionId": "9trCYylZ",
+    "gameVersions": [
+      "1.18",
+      "1.18.1",
+      "1.18.2"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-27T00:28:36.758008Z",
+    "filename": "fabric-tab-2.2.0+mc1.18.x.jar",
+    "url": "https://cdn.modrinth.com/data/9J38edBm/versions/9trCYylZ/fabric-tab-2.2.0%2Bmc1.18.x.jar",
+    "sha512": "06e79e2e2c06716ec423e796a9a5d200730faa57fb1e5e89b4742b02dc5f00141bc0a6f1b93169f237fec2a8f2afa7145c94e50b3a599f2d21865485d7fdadfa"
+  },
+  "2.2.0+1.19": {
+    "versionId": "1J75Ide6",
+    "gameVersions": [
+      "1.19",
+      "1.19.1",
+      "1.19.2",
+      "1.19.3",
+      "1.19.4"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-27T00:28:37.746530Z",
+    "filename": "fabric-tab-2.2.0+mc1.19.x.jar",
+    "url": "https://cdn.modrinth.com/data/9J38edBm/versions/1J75Ide6/fabric-tab-2.2.0%2Bmc1.19.x.jar",
+    "sha512": "dcf313472efe51523f02e48a1225b12679c663a36795887b954c6029f5c0283a6e064de8c5241d7a7a7ae8faa29b23a84c091da1c760bd61a782f575bc7e2407"
+  },
+  "2.2.0+1.20": {
+    "versionId": "nkdnOW2w",
+    "gameVersions": [
+      "1.20",
+      "1.20.1"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-27T00:28:38.231985Z",
+    "filename": "fabric-tab-2.2.0+mc1.20.x.jar",
+    "url": "https://cdn.modrinth.com/data/9J38edBm/versions/nkdnOW2w/fabric-tab-2.2.0%2Bmc1.20.x.jar",
+    "sha512": "ef5378bdad6cf5cdadbcd131fb657e10c8a75ac0897ead8119cc25ea8649114afa53c823fecd9b0add485ba3b3f2a13552b6714750dc5a06fe20cdc039ceba1b"
+  },
+  "2.2.0+1.21": {
+    "versionId": "HhUeqME0",
+    "gameVersions": [
+      "1.21",
+      "1.21.1",
+      "1.21.2",
+      "1.21.3",
+      "1.21.4",
+      "1.21.5",
+      "1.21.6",
+      "1.21.7",
+      "1.21.8",
+      "1.21.9",
+      "1.21.10",
+      "1.21.11"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-27T00:28:39.210593Z",
+    "filename": "fabric-tab-2.2.0+mc1.21.x.jar",
+    "url": "https://cdn.modrinth.com/data/9J38edBm/versions/HhUeqME0/fabric-tab-2.2.0%2Bmc1.21.x.jar",
+    "sha512": "c89cd093e56e4cc0764ccaf3f2f8e633364a67c3fe71519abfa2b6494ff53cc3a53fc0b31a9d32a4985c16d956a03d4fb72de16d24fa9b70cb084b8ed50e8adc"
+  },
+  "2.2.0+26.1": {
+    "versionId": "6t5TMUEw",
+    "gameVersions": [
+      "26.1",
+      "26.1.1",
+      "26.1.2"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-27T00:28:40.069921Z",
+    "filename": "fabric-tab-2.2.0+mc26.1-26.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/9J38edBm/versions/6t5TMUEw/fabric-tab-2.2.0%2Bmc26.1-26.1.2.jar",
+    "sha512": "e06c1582ddbf1c247272a2f139b0016534c2982b5a2b43c0a1d7079e65c099c40e0e18677beef3badf2826e2f321f42dd88b16437bcdb52815f51a19b4237c82"
+  },
+  "2.2.0+26.2": {
+    "versionId": "PrD8WVg1",
+    "gameVersions": [
+      "26.2",
+      "26.3"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-27T00:28:40.914209Z",
+    "filename": "fabric-tab-2.2.0+mc26.2-26.3.jar",
+    "url": "https://cdn.modrinth.com/data/9J38edBm/versions/PrD8WVg1/fabric-tab-2.2.0%2Bmc26.2-26.3.jar",
+    "sha512": "5f2f7957089eabcdf1d4afad367d907d7f13034b78ff95455619345cfcb242acdc41790a359c8280a54e12257ed87948a8b87a0152fdf0cfaeae3c0f33fce79b"
+  },
+  "2.3.0+1.21.1-fabric": {
+    "versionId": "FHJ02vVA",
+    "gameVersions": [
+      "1.21.1"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-29T16:42:08.755983Z",
+    "filename": "tab-list-fabric-2.3.0+mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/9J38edBm/versions/FHJ02vVA/tab-list-fabric-2.3.0%2Bmc1.21.1.jar",
+    "sha512": "562bf3413ca23e194b99a434c1174055a21288c6a2a4f642d8f8ebdd636a8b2739846adb6d433e2b932629a37110a41cb12f21daad66f387567805f6f664e19a"
+  },
+  "2.3.0+1.21.11-fabric": {
+    "versionId": "JyBZTZJX",
+    "gameVersions": [
+      "1.21.11"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-29T16:42:09.822104Z",
+    "filename": "tab-list-fabric-2.3.0+mc1.21.11.jar",
+    "url": "https://cdn.modrinth.com/data/9J38edBm/versions/JyBZTZJX/tab-list-fabric-2.3.0%2Bmc1.21.11.jar",
+    "sha512": "f6b3f9b2a396ef11dd79f24028e894ca13ef458f5e3ee362f4c3b7b013c70a86e3c7b69712267e7e83637f809981a83a1532a6dc928d916c6390e37984e6bd6a"
+  },
+  "2.3.0+26.1.2-fabric": {
+    "versionId": "MZsfERhP",
+    "gameVersions": [
+      "26.1.2"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-29T16:42:11.091790Z",
+    "filename": "tab-list-fabric-2.3.0+mc26.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/9J38edBm/versions/MZsfERhP/tab-list-fabric-2.3.0%2Bmc26.1.2.jar",
+    "sha512": "bce1d1ceeb3c5795ec8540c31d2703d8c37793c09b114282f77a677728121e6d3fa524d750f4f68e691811731dd97183551b8d161e715eb79ed056ead6078f41"
+  },
+  "2.3.0+26.3-fabric": {
+    "versionId": "9h4LTKdo",
+    "gameVersions": [
+      "26.3"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-29T16:42:11.916096Z",
+    "filename": "tab-list-fabric-2.3.0+mc26.3.jar",
+    "url": "https://cdn.modrinth.com/data/9J38edBm/versions/9h4LTKdo/tab-list-fabric-2.3.0%2Bmc26.3.jar",
+    "sha512": "19b9216417ff1ee82cda2fbffe533da988e3c88c06a46a9c6a645422f05997e9510a12e3bec37a7701651cd83152775b3a0ce43f62b6489af1ba6efdceda4de2"
   }
 }

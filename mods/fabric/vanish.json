@@ -395,8 +395,8 @@
   "1.5.18+1.21.6-rc1": {
     "versionId": "BZxqxDMR",
     "gameVersions": [
-      "1.21.6-rc1",
       "1.21.6",
+      "1.21.6-rc1",
       "1.21.7",
       "1.21.8"
     ],
@@ -622,8 +622,8 @@
   "1.5.7+1.21.2-rc2": {
     "versionId": "2ecYWOit",
     "gameVersions": [
-      "1.21.2-rc2",
       "1.21.2",
+      "1.21.2-rc2",
       "1.21.3"
     ],
     "versionType": "release",
@@ -785,8 +785,8 @@
   "1.6.1+1.21.9-rc1": {
     "versionId": "TP3a7Lp9",
     "gameVersions": [
-      "1.21.9-rc1",
-      "1.21.9"
+      "1.21.9",
+      "1.21.9-rc1"
     ],
     "versionType": "release",
     "datePublished": "2025-09-30T08:00:02.479477Z",
@@ -890,8 +890,8 @@
   "1.6.10+26.2-rc-2": {
     "versionId": "4ptiwdSM",
     "gameVersions": [
-      "26.2-rc-2",
-      "26.2"
+      "26.2",
+      "26.2-rc-2"
     ],
     "versionType": "release",
     "datePublished": "2026-06-15T15:12:05.632386Z",
@@ -995,8 +995,8 @@
   "1.6.11+26.2-rc-2": {
     "versionId": "ZUr9FGjL",
     "gameVersions": [
-      "26.2-rc-2",
-      "26.2"
+      "26.2",
+      "26.2-rc-2"
     ],
     "versionType": "release",
     "datePublished": "2026-06-15T23:30:01.327059Z",
@@ -1453,6 +1453,132 @@
     "url": "https://cdn.modrinth.com/data/UL4bJFDY/versions/KgeCcJWw/vanish-1.6.16%2B26.3.jar",
     "sha512": "ee60a0ca4551a99929b9e2c6b9b13206b8246d9a35289790acc637e36174b35fe615acb470845ab9ac5a3e283051e2e00cf56b24af124d10414aa6e8db8917e3"
   },
+  "1.6.17+1.21.1": {
+    "versionId": "snP4rHMR",
+    "gameVersions": [
+      "1.21",
+      "1.21.1"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-02T19:04:02.555395Z",
+    "filename": "vanish-1.6.17+1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/UL4bJFDY/versions/snP4rHMR/vanish-1.6.17%2B1.21.1.jar",
+    "sha512": "5bd2bf98154c73540abf83f3258b4bb7f1b1299f8480b133cce6beee3a80f2ad7fdf58b0a2758ca5f346cf7175a2dc5a1eeb7f199e47679ad241465012228280"
+  },
+  "1.6.17+1.21.10": {
+    "versionId": "D236EZDy",
+    "gameVersions": [
+      "1.21.10"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-02T19:04:46.474955Z",
+    "filename": "vanish-1.6.17+1.21.10.jar",
+    "url": "https://cdn.modrinth.com/data/UL4bJFDY/versions/D236EZDy/vanish-1.6.17%2B1.21.10.jar",
+    "sha512": "977492aa2194b2fdf996955e92ef604642da12a53b2510944fcd18f75a46c74741f11248988f815876dbedffbe161ea2e1bec5e241cde1f406acfcad3f3139b4"
+  },
+  "1.6.17+1.21.11": {
+    "versionId": "hccmeV5o",
+    "gameVersions": [
+      "1.21.11"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-02T19:04:49.001091Z",
+    "filename": "vanish-1.6.17+1.21.11.jar",
+    "url": "https://cdn.modrinth.com/data/UL4bJFDY/versions/hccmeV5o/vanish-1.6.17%2B1.21.11.jar",
+    "sha512": "6cf2c408f8741f51b74cdc9cf684c47054b1bce20bd3af4b2fe167c8de429a1e2d72f9339a69c7b4b974afc9770c22a235d2bd9d3ad22c99bb416c2ffb6ec656"
+  },
+  "1.6.17+1.21.4": {
+    "versionId": "LCMUARxd",
+    "gameVersions": [
+      "1.21.4"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-02T19:04:23.617242Z",
+    "filename": "vanish-1.6.17+1.21.4.jar",
+    "url": "https://cdn.modrinth.com/data/UL4bJFDY/versions/LCMUARxd/vanish-1.6.17%2B1.21.4.jar",
+    "sha512": "fd6b00915b5632bec1b7e7d1f2f2937e5183679caa181acab69b4086b492fddbf79d8f53f7671c4004d568578144e05e82164782a86c0956bb9ffaa610c29c6b"
+  },
+  "1.6.17+1.21.5": {
+    "versionId": "2hX9mrKm",
+    "gameVersions": [
+      "1.21.5"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-02T19:04:31.344128Z",
+    "filename": "vanish-1.6.17+1.21.5.jar",
+    "url": "https://cdn.modrinth.com/data/UL4bJFDY/versions/2hX9mrKm/vanish-1.6.17%2B1.21.5.jar",
+    "sha512": "02bdd9d5bf6e16583e64ebb3f0f9480102b69ab5d4d0b5705403158ad774c88fb13bb07318f5fcbe255c0c901968512d372ce9088e512946da8669db3a9d15f9"
+  },
+  "1.6.17+1.21.8": {
+    "versionId": "aTnPC3Xz",
+    "gameVersions": [
+      "1.21.6",
+      "1.21.7",
+      "1.21.8"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-02T19:04:38.019154Z",
+    "filename": "vanish-1.6.17+1.21.8.jar",
+    "url": "https://cdn.modrinth.com/data/UL4bJFDY/versions/aTnPC3Xz/vanish-1.6.17%2B1.21.8.jar",
+    "sha512": "51239ea691148e1c7972850c9ced780a50f6fd2c2264c32ed95e0e05364665a8173ac30c96a82e87746aa39e855c4ced5669ab3675f2edc65b73bd33b0edb1fa"
+  },
+  "1.6.17+1.21.9": {
+    "versionId": "ybaAClyt",
+    "gameVersions": [
+      "1.21.9"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-02T19:04:41.651738Z",
+    "filename": "vanish-1.6.17+1.21.9.jar",
+    "url": "https://cdn.modrinth.com/data/UL4bJFDY/versions/ybaAClyt/vanish-1.6.17%2B1.21.9.jar",
+    "sha512": "a65d7bacd2abcf96940d63ada73d81b2f649c5b114bf788d28af0f9d9e70ab05895eaa2f90bc4e01f2ce9ef2dacdea21afba706301b5cd03e5b3a730ca6ad65a"
+  },
+  "1.6.17+26.1.2": {
+    "versionId": "iNeMmC7W",
+    "gameVersions": [
+      "26.1",
+      "26.1.1",
+      "26.1.2"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-02T19:04:51.939255Z",
+    "filename": "vanish-1.6.17+26.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/UL4bJFDY/versions/iNeMmC7W/vanish-1.6.17%2B26.1.2.jar",
+    "sha512": "213efbdbedff7d47aae3e93c780bc37a49b30bc862243f4434dc6e28201a2ef55c07b8f010afe8cc4d6909ea6d5d20e9ac4ab330aad30f5f4c75a9795586d167"
+  },
+  "1.6.17+26.2": {
+    "versionId": "M7JLPx0c",
+    "gameVersions": [
+      "26.2"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-02T19:04:54.998210Z",
+    "filename": "vanish-1.6.17+26.2.jar",
+    "url": "https://cdn.modrinth.com/data/UL4bJFDY/versions/M7JLPx0c/vanish-1.6.17%2B26.2.jar",
+    "sha512": "a195cabe93f73e16f1ea07e7bc81189c210a585bf20125dc6552629b30021697191293926b951df6221f89e01abfa87ab26daa460b91aa5175ddea7f0b89e788"
+  },
+  "1.6.17+26.3": {
+    "versionId": "CKL18gup",
+    "gameVersions": [
+      "26.3"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-02T19:04:56.442661Z",
+    "filename": "vanish-1.6.17+26.3.jar",
+    "url": "https://cdn.modrinth.com/data/UL4bJFDY/versions/CKL18gup/vanish-1.6.17%2B26.3.jar",
+    "sha512": "c510392714bcb3b0fd6351df117f8214863a126cc9cee4a0ffe0e31fb7a60e97e3d2a98db7def36eceb513459424b851743857de54dd4ee08b1705f5cc29d889"
+  },
+  "1.6.17+26.4-rc-1": {
+    "versionId": "Sf6i1DcD",
+    "gameVersions": [
+      "26.4-rc-1"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-07T01:22:32.761370Z",
+    "filename": "vanish-1.6.17+26.4-rc-1.jar",
+    "url": "https://cdn.modrinth.com/data/UL4bJFDY/versions/Sf6i1DcD/vanish-1.6.17%2B26.4-rc-1.jar",
+    "sha512": "f47f122a892faf4744e5a0d6ca17ba2433ac81aad71da3bd4450ebf655bd22b549de3f82ebfacf7b765ad3dd2a9c0fca0361ef13fc09439ba52a32ceaf46c85e"
+  },
   "1.6.2+1.21.1": {
     "versionId": "XIdLka8o",
     "gameVersions": [
@@ -1479,8 +1605,8 @@
   "1.6.2+1.21.11-rc2": {
     "versionId": "PWMyd8wn",
     "gameVersions": [
-      "1.21.11-rc2",
-      "1.21.11"
+      "1.21.11",
+      "1.21.11-rc2"
     ],
     "versionType": "release",
     "datePublished": "2025-12-05T14:31:02.526729Z",
