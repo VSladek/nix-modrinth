@@ -13,7 +13,7 @@
   "v.1.0.0+mod-7W8iTWbG": {
     "versionId": "7W8iTWbG",
     "gameVersions": [
-      "1.20.4"
+      "1.20.1"
     ],
     "versionType": "release",
     "datePublished": "2024-04-05T11:10:46.076608Z",
@@ -24,7 +24,7 @@
   "v.1.2.0+mod": {
     "versionId": "M6ltvjGl",
     "gameVersions": [
-      "1.20.4"
+      "1.20.1"
     ],
     "versionType": "release",
     "datePublished": "2024-04-10T15:32:15.030030Z",
@@ -35,7 +35,7 @@
   "v.1.3.0+mod": {
     "versionId": "Dq55uEV8",
     "gameVersions": [
-      "1.20.4"
+      "1.20.1"
     ],
     "versionType": "release",
     "datePublished": "2024-04-11T21:04:37.180075Z",
@@ -46,8 +46,7 @@
   "v.2.2.0+mod": {
     "versionId": "nVJSDMoz",
     "gameVersions": [
-      "1.20.5",
-      "1.20.6"
+      "1.20.1"
     ],
     "versionType": "release",
     "datePublished": "2024-06-18T16:22:07.931331Z",
@@ -58,7 +57,7 @@
   "v.2.2.1+mod": {
     "versionId": "Pub9AAgC",
     "gameVersions": [
-      "1.21"
+      "1.21.1"
     ],
     "versionType": "release",
     "datePublished": "2024-06-18T16:47:08.078508Z",
@@ -69,8 +68,7 @@
   "v.2.3.0+mod": {
     "versionId": "Ldgq6cMx",
     "gameVersions": [
-      "1.20.5",
-      "1.20.6"
+      "1.20.1"
     ],
     "versionType": "release",
     "datePublished": "2024-06-18T17:30:38.939337Z",
@@ -81,8 +79,7 @@
   "v.2.3.1+mod-TurvqzE6": {
     "versionId": "TurvqzE6",
     "gameVersions": [
-      "1.20.5",
-      "1.20.6"
+      "1.20.1"
     ],
     "versionType": "release",
     "datePublished": "2024-06-20T12:12:11.882105Z",
@@ -93,7 +90,7 @@
   "v.2.3.1+mod-wUwc2uG0": {
     "versionId": "wUwc2uG0",
     "gameVersions": [
-      "1.21"
+      "1.21.1"
     ],
     "versionType": "release",
     "datePublished": "2024-06-18T17:31:18.844350Z",
@@ -104,7 +101,7 @@
   "v.2.3.2+mod": {
     "versionId": "4DzRqIpN",
     "gameVersions": [
-      "1.21"
+      "1.21.1"
     ],
     "versionType": "release",
     "datePublished": "2024-06-20T12:01:47.082609Z",
@@ -115,7 +112,7 @@
   "v.2.3.3+mod": {
     "versionId": "QOanky7e",
     "gameVersions": [
-      "1.21"
+      "1.21.1"
     ],
     "versionType": "release",
     "datePublished": "2024-06-20T12:56:40.653640Z",
@@ -126,7 +123,7 @@
   "v.2.3.4+mod": {
     "versionId": "GNYXgHpo",
     "gameVersions": [
-      "1.21"
+      "1.21.1"
     ],
     "versionType": "release",
     "datePublished": "2024-06-21T11:06:15.266129Z",
@@ -137,7 +134,7 @@
   "v.2.4.4+mod": {
     "versionId": "Awg93RjT",
     "gameVersions": [
-      "1.21"
+      "1.21.1"
     ],
     "versionType": "release",
     "datePublished": "2024-06-24T14:18:56.588343Z",
@@ -148,7 +145,7 @@
   "v.2.5.4+mod": {
     "versionId": "ubjMohpS",
     "gameVersions": [
-      "1.21"
+      "1.21.1"
     ],
     "versionType": "release",
     "datePublished": "2024-07-04T15:56:22.412816Z",
@@ -159,7 +156,6 @@
   "v.2.6.4+mod": {
     "versionId": "LT6i3sIs",
     "gameVersions": [
-      "1.21",
       "1.21.1"
     ],
     "versionType": "release",
@@ -171,7 +167,6 @@
   "v.2.6.5+mod": {
     "versionId": "759CdgB4",
     "gameVersions": [
-      "1.21",
       "1.21.1"
     ],
     "versionType": "release",
@@ -183,11 +178,7 @@
   "v.2.7.5+mod": {
     "versionId": "KE9Q5Ru6",
     "gameVersions": [
-      "1.21",
-      "1.21.1",
-      "1.21.2",
-      "1.21.3",
-      "1.21.4"
+      "1.21.1"
     ],
     "versionType": "release",
     "datePublished": "2024-09-05T17:03:27.470153Z",
@@ -198,7 +189,7 @@
   "v.3.0.1+mod": {
     "versionId": "ZrmZQw9O",
     "gameVersions": [
-      "1.21.4"
+      "1.21.6"
     ],
     "versionType": "release",
     "datePublished": "2024-12-23T11:18:40.032394Z",
@@ -209,7 +200,7 @@
   "v.3.0.2+mod": {
     "versionId": "WFoPrtL8",
     "gameVersions": [
-      "1.21.4"
+      "1.21.6"
     ],
     "versionType": "release",
     "datePublished": "2024-12-29T16:23:35.206966Z",
@@ -220,11 +211,7 @@
   "v.3.1.2+mod": {
     "versionId": "UJjWmsfs",
     "gameVersions": [
-      "1.21",
-      "1.21.1",
-      "1.21.2",
-      "1.21.3",
-      "1.21.4"
+      "1.21.1"
     ],
     "versionType": "release",
     "datePublished": "2025-01-29T13:50:05.378504Z",
@@ -235,11 +222,7 @@
   "v.3.1.3+mod": {
     "versionId": "NntgpbPW",
     "gameVersions": [
-      "1.21",
-      "1.21.1",
-      "1.21.2",
-      "1.21.3",
-      "1.21.4"
+      "1.21.1"
     ],
     "versionType": "release",
     "datePublished": "2025-02-17T18:08:05.781031Z",
@@ -250,11 +233,7 @@
   "v.3.2.0+mod": {
     "versionId": "uk114CgC",
     "gameVersions": [
-      "1.21",
-      "1.21.1",
-      "1.21.2",
-      "1.21.3",
-      "1.21.4"
+      "1.21.1"
     ],
     "versionType": "release",
     "datePublished": "2025-02-28T23:54:29.887934Z",
@@ -265,11 +244,7 @@
   "v.3.2.1+mod": {
     "versionId": "6seHsxTz",
     "gameVersions": [
-      "1.21",
-      "1.21.1",
-      "1.21.2",
-      "1.21.3",
-      "1.21.4"
+      "1.21.1"
     ],
     "versionType": "release",
     "datePublished": "2025-03-29T16:04:33.245497Z",
@@ -280,11 +255,7 @@
   "v.3.2.2+mod": {
     "versionId": "oAT27Aql",
     "gameVersions": [
-      "1.21",
-      "1.21.1",
-      "1.21.2",
-      "1.21.3",
-      "1.21.4"
+      "1.21.1"
     ],
     "versionType": "release",
     "datePublished": "2025-04-09T12:57:10.584410Z",
@@ -295,11 +266,7 @@
   "v.3.2.3+mod": {
     "versionId": "6gUmO7KD",
     "gameVersions": [
-      "1.21",
-      "1.21.1",
-      "1.21.2",
-      "1.21.3",
-      "1.21.4"
+      "1.21.1"
     ],
     "versionType": "release",
     "datePublished": "2025-05-13T13:04:55.707834Z",
@@ -310,7 +277,7 @@
   "v.3.3.2+mod": {
     "versionId": "g3F7LvoZ",
     "gameVersions": [
-      "1.21.5"
+      "1.21.6"
     ],
     "versionType": "release",
     "datePublished": "2025-05-01T08:16:33.085670Z",
@@ -321,7 +288,7 @@
   "v.3.3.3+mod": {
     "versionId": "M7w5un00",
     "gameVersions": [
-      "1.21.5"
+      "1.21.6"
     ],
     "versionType": "release",
     "datePublished": "2025-05-03T08:25:10.366046Z",
@@ -332,7 +299,7 @@
   "v.3.4.3+mod": {
     "versionId": "8jdHCnD0",
     "gameVersions": [
-      "1.21.5"
+      "1.21.6"
     ],
     "versionType": "release",
     "datePublished": "2025-05-17T09:41:43.334064Z",
@@ -343,7 +310,7 @@
   "v.3.4.4+mod": {
     "versionId": "99qT2pRM",
     "gameVersions": [
-      "1.21.5"
+      "1.21.6"
     ],
     "versionType": "release",
     "datePublished": "2025-05-18T10:10:49.702017Z",
@@ -354,7 +321,7 @@
   "v.4.0.0+mod": {
     "versionId": "8J4wUex6",
     "gameVersions": [
-      "1.21.5"
+      "1.21.6"
     ],
     "versionType": "release",
     "datePublished": "2025-04-05T09:40:55.054898Z",
@@ -365,7 +332,7 @@
   "v.4.0.1+mod": {
     "versionId": "Hv3LYQjO",
     "gameVersions": [
-      "1.21.5"
+      "1.21.6"
     ],
     "versionType": "release",
     "datePublished": "2025-04-08T07:48:35.500568Z",
@@ -376,7 +343,7 @@
   "v1.1.0+mod": {
     "versionId": "ywETVi5T",
     "gameVersions": [
-      "1.20.4"
+      "1.20.1"
     ],
     "versionType": "release",
     "datePublished": "2024-04-05T13:52:37.719056Z",
@@ -387,10 +354,7 @@
   "v3.2.4+mod": {
     "versionId": "HEuXD8X1",
     "gameVersions": [
-      "1.21",
-      "1.21.1",
-      "1.21.2",
-      "1.21.3"
+      "1.21.1"
     ],
     "versionType": "release",
     "datePublished": "2025-07-12T11:07:05.978887Z",
@@ -401,10 +365,7 @@
   "v3.2.5+mod": {
     "versionId": "nSEC1X9n",
     "gameVersions": [
-      "1.21",
-      "1.21.1",
-      "1.21.2",
-      "1.21.3"
+      "1.21.1"
     ],
     "versionType": "release",
     "datePublished": "2025-07-12T19:15:08.914490Z",
@@ -415,7 +376,7 @@
   "v3.4.5+mod": {
     "versionId": "fGn8ijtJ",
     "gameVersions": [
-      "1.21.5"
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2025-08-27T19:29:32.446614Z",
@@ -532,8 +493,8 @@
   "v3.6.3+mod": {
     "versionId": "JKhTVqTY",
     "gameVersions": [
-      "1.21.9",
-      "1.21.10"
+      "1.21.10",
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2025-09-30T21:46:59.496950Z",
@@ -544,11 +505,11 @@
   "v4.0.0+mod": {
     "versionId": "3SjHzSfG",
     "gameVersions": [
+      "1.21.10",
       "1.21.6",
       "1.21.7",
       "1.21.8",
-      "1.21.9",
-      "1.21.10"
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2025-10-26T13:43:23.224332Z",
@@ -559,11 +520,11 @@
   "v4.1.0+mod": {
     "versionId": "7qKpLCzQ",
     "gameVersions": [
+      "1.21.10",
       "1.21.6",
       "1.21.7",
       "1.21.8",
-      "1.21.9",
-      "1.21.10"
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2025-10-27T19:17:24.396692Z",
@@ -574,11 +535,11 @@
   "v4.1.1+mod": {
     "versionId": "NOBeiYZh",
     "gameVersions": [
+      "1.21.10",
       "1.21.6",
       "1.21.7",
       "1.21.8",
-      "1.21.9",
-      "1.21.10"
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2025-11-03T09:17:45.565780Z",
@@ -589,11 +550,11 @@
   "v4.2.1+mod": {
     "versionId": "d4SVuVxq",
     "gameVersions": [
+      "1.21.10",
       "1.21.6",
       "1.21.7",
       "1.21.8",
-      "1.21.9",
-      "1.21.10"
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2025-11-03T17:15:18.287601Z",
@@ -604,11 +565,11 @@
   "v4.2.2+mod": {
     "versionId": "Il9GRbc2",
     "gameVersions": [
+      "1.21.10",
       "1.21.6",
       "1.21.7",
       "1.21.8",
-      "1.21.9",
-      "1.21.10"
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2025-11-21T17:08:10.829261Z",
@@ -619,11 +580,11 @@
   "v4.3.2+mod": {
     "versionId": "81NENwKj",
     "gameVersions": [
+      "1.21.10",
       "1.21.6",
       "1.21.7",
       "1.21.8",
-      "1.21.9",
-      "1.21.10"
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2025-11-23T13:40:08.340318Z",
@@ -634,12 +595,12 @@
   "v4.4.2+mod": {
     "versionId": "2OjX88dQ",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
-      "1.21.9",
-      "1.21.10",
-      "1.21.11"
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2025-12-10T19:56:54.534453Z",
@@ -650,12 +611,12 @@
   "v4.4.3+mod": {
     "versionId": "j8dm8lUC",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
-      "1.21.9",
-      "1.21.10",
-      "1.21.11"
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2026-01-08T22:30:46.989810Z",
@@ -666,12 +627,12 @@
   "v4.4.3-mc1.21.6++mod": {
     "versionId": "X4M8Ir8r",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
-      "1.21.9",
-      "1.21.10",
-      "1.21.11"
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2026-01-10T21:46:19.404662Z",
@@ -682,12 +643,12 @@
   "v4.5.3-mc1.21.6++mod": {
     "versionId": "yN1B9MVJ",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
-      "1.21.9",
-      "1.21.10",
-      "1.21.11"
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2026-02-01T21:38:44.349725Z",
@@ -698,12 +659,12 @@
   "v4.5.4+mod": {
     "versionId": "pj985Ldl",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
-      "1.21.9",
-      "1.21.10",
-      "1.21.11"
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2026-03-07T15:39:24.640181Z",
@@ -714,12 +675,12 @@
   "v4.5.4-mc1.21.6++mod": {
     "versionId": "F4SNt1KY",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
-      "1.21.9",
-      "1.21.10",
-      "1.21.11"
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2026-03-01T16:46:16.155331Z",
@@ -730,12 +691,12 @@
   "v4.5.5+mod-AKBoz698": {
     "versionId": "AKBoz698",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
-      "1.21.9",
-      "1.21.10",
-      "1.21.11"
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2026-03-11T09:41:31.676289Z",
@@ -746,12 +707,12 @@
   "v4.5.5+mod-B52o9KRs": {
     "versionId": "B52o9KRs",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
-      "1.21.9",
-      "1.21.10",
-      "1.21.11"
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2026-03-16T10:14:45.647530Z",
@@ -762,12 +723,12 @@
   "v4.5.5+mod-Mujn3JtR": {
     "versionId": "Mujn3JtR",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
-      "1.21.9",
-      "1.21.10",
-      "1.21.11"
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2026-03-11T09:41:49.626072Z",
@@ -778,12 +739,12 @@
   "v4.5.6+mod": {
     "versionId": "IFWUO6Ig",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
       "1.21.9",
-      "1.21.10",
-      "1.21.11",
       "26.1"
     ],
     "versionType": "release",
@@ -795,12 +756,12 @@
   "v4.5.7+mod": {
     "versionId": "KSf7RxcG",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
       "1.21.9",
-      "1.21.10",
-      "1.21.11",
       "26.1"
     ],
     "versionType": "release",
@@ -812,12 +773,12 @@
   "v4.6.0+mod": {
     "versionId": "keFemDMw",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
       "1.21.9",
-      "1.21.10",
-      "1.21.11",
       "26.1"
     ],
     "versionType": "release",
@@ -829,12 +790,12 @@
   "v4.6.0.1+mod": {
     "versionId": "6PLTzcs3",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
       "1.21.9",
-      "1.21.10",
-      "1.21.11",
       "26.1",
       "26.1.1"
     ],
@@ -847,12 +808,12 @@
   "v4.6.0.2+mod": {
     "versionId": "CSocP0w6",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
       "1.21.9",
-      "1.21.10",
-      "1.21.11",
       "26.1",
       "26.1.1"
     ],
@@ -865,12 +826,12 @@
   "v4.6.1+mod": {
     "versionId": "R2bu8zws",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
       "1.21.9",
-      "1.21.10",
-      "1.21.11",
       "26.1",
       "26.1.1"
     ],
@@ -883,12 +844,12 @@
   "v4.6.2+mod": {
     "versionId": "wq0lYCd7",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
       "1.21.9",
-      "1.21.10",
-      "1.21.11",
       "26.1",
       "26.1.1",
       "26.1.2"
@@ -902,12 +863,12 @@
   "v4.6.3+mod": {
     "versionId": "hxzDf3S6",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
       "1.21.9",
-      "1.21.10",
-      "1.21.11",
       "26.1",
       "26.1.1",
       "26.1.2"
@@ -921,12 +882,12 @@
   "v4.6.4+mod-hz02jwgt": {
     "versionId": "hz02jwgt",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
       "1.21.9",
-      "1.21.10",
-      "1.21.11",
       "26.1",
       "26.1.1",
       "26.1.2"
@@ -940,12 +901,12 @@
   "v4.6.4+mod-kZI9C6BF": {
     "versionId": "kZI9C6BF",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
       "1.21.9",
-      "1.21.10",
-      "1.21.11",
       "26.1",
       "26.1.1",
       "26.1.2"
@@ -959,12 +920,12 @@
   "v4.7.0+mod": {
     "versionId": "e2SwZvOh",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
       "1.21.9",
-      "1.21.10",
-      "1.21.11",
       "26.1",
       "26.1.1",
       "26.1.2"
@@ -978,12 +939,12 @@
   "v4.7.1+mod": {
     "versionId": "bQzWcHq5",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
       "1.21.9",
-      "1.21.10",
-      "1.21.11",
       "26.1",
       "26.1.1",
       "26.1.2"
@@ -997,12 +958,12 @@
   "v4.7.2+mod": {
     "versionId": "Gg0IftfV",
     "gameVersions": [
+      "1.21.10",
+      "1.21.11",
       "1.21.6",
       "1.21.7",
       "1.21.8",
       "1.21.9",
-      "1.21.10",
-      "1.21.11",
       "26.1",
       "26.1.1",
       "26.1.2"
@@ -1012,6 +973,28 @@
     "filename": "mob-heads-v4.7.2.jar",
     "url": "https://cdn.modrinth.com/data/82uI0waE/versions/Gg0IftfV/mob-heads-v4.7.2.jar",
     "sha512": "a88fd155340baece04e3f442d95ccb83b3896c208bfb4f3dfd118c8dc8be3557c5ea0a8e01fa7d9e827c8970caf852e7d8e52e39cab8ee2c2b88d381f9270f6c"
+  },
+  "v5.0.0+mc1.20.1+mod": {
+    "versionId": "NnURMW0u",
+    "gameVersions": [
+      "1.20.1"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-05T11:30:55.526564Z",
+    "filename": "mob-heads-v5.0.0+mc1.20.1.jar",
+    "url": "https://cdn.modrinth.com/data/82uI0waE/versions/NnURMW0u/mob-heads-v5.0.0%2Bmc1.20.1.jar",
+    "sha512": "2aab56115040e7ab7404724563e763c2c7412c18d4a2a9b5f1d420bd07524114f3312cfd6879f89190a25ac142124c99d7d1d2b3b338f740c46405b19115743a"
+  },
+  "v5.0.0+mc1.21.1+mod": {
+    "versionId": "2GFyu40l",
+    "gameVersions": [
+      "1.21.1"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-04T19:21:55.757966Z",
+    "filename": "mob-heads-v5.0.0+mc1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/82uI0waE/versions/2GFyu40l/mob-heads-v5.0.0%2Bmc1.21.1.jar",
+    "sha512": "1740f0b4e55d1e86421e6e64af16a22b3c2577976e796149a95439df8b670dcabb019ee0a54b558f4c0cbf48698fd8c58313cb33e97e5d46f6918586c938a99a"
   },
   "v5.0.0+mod": {
     "versionId": "mBjPwwW7",
@@ -1100,5 +1083,83 @@
     "filename": "mob-heads-v5.3.1.jar",
     "url": "https://cdn.modrinth.com/data/82uI0waE/versions/XjvhaBUq/mob-heads-v5.3.1.jar",
     "sha512": "b79f8aba3f80fb97b1fee071aa72752bb3be5b787b89eed4f6360d4226cf5b415f94295a025e4cd0d41b99cd3694601f7044d5887bda4e99bdec1b4f87363e21"
+  },
+  "v5.4.0.1+mod": {
+    "versionId": "kXYabTzl",
+    "gameVersions": [
+      "26.3"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-19T12:48:29.692117Z",
+    "filename": "mob-heads-v4.5.0.1.jar",
+    "url": "https://cdn.modrinth.com/data/82uI0waE/versions/kXYabTzl/mob-heads-v4.5.0.1.jar",
+    "sha512": "7a7e03bd57a4ad0c471c566df4fc8fd444a56b9523aec1537984fc6a220564ffe0caedec13a5a27a8884b19020a5cc2868601c471c166d839ac36b45ee627649"
+  },
+  "v5.4.1+1.21.9-26.2+mod": {
+    "versionId": "wKbhtHoq",
+    "gameVersions": [
+      "26.1.2",
+      "26.1.1",
+      "26.1",
+      "1.21.11",
+      "1.21.10",
+      "1.21.9",
+      "26.2"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-19T16:00:33.178440Z",
+    "filename": "mob-heads-v4.5.1+1.21.9-26.2.jar",
+    "url": "https://cdn.modrinth.com/data/82uI0waE/versions/wKbhtHoq/mob-heads-v4.5.1%2B1.21.9-26.2.jar",
+    "sha512": "78435fc299a6d681e570c0e11754d48682edaa239c2cc13b33728c9d590e3606f3a66dc99e428ed816c31d56d97cb3281e840409a7301545ef50f832b1be1010"
+  },
+  "v5.4.2.0+1.21.9-26.2+mod": {
+    "versionId": "xeuUCGwa",
+    "gameVersions": [
+      "26.2",
+      "26.1.2",
+      "26.1.1",
+      "26.1",
+      "1.21.11",
+      "1.21.10",
+      "1.21.9"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-19T18:29:21.725915Z",
+    "filename": "mob-heads-v4.5.2.0+1.21.9-26.2.jar",
+    "url": "https://cdn.modrinth.com/data/82uI0waE/versions/xeuUCGwa/mob-heads-v4.5.2.0%2B1.21.9-26.2.jar",
+    "sha512": "ad5335c8ca34a1da973ac61ccaecab8106fe968ad5b04c1e1b7a839f91ddbb2a77aaed0769de7be1530b7f7dc85939cd0c640af1a8504626f9499c382d3e6444"
+  },
+  "v5.4.3+mod": {
+    "versionId": "JZkBW3Fs",
+    "gameVersions": [
+      "26.3"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-24T16:46:05.873861Z",
+    "filename": "mob-heads-v5.4.3.jar",
+    "url": "https://cdn.modrinth.com/data/82uI0waE/versions/JZkBW3Fs/mob-heads-v5.4.3.jar",
+    "sha512": "ff4866c9a2428e60fda2a38bdef66293fb96cb30d4dd6bcde57b6745d64a0c855ab22bec3ac2436e67b69ce92f1d68798b3fc757c57efeb59d8fd53ef089479b"
+  },
+  "v5.4.4+mod": {
+    "versionId": "PDdCdSIy",
+    "gameVersions": [
+      "26.3"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-25T23:17:40.528453Z",
+    "filename": "mob-heads-v5.4.4.jar",
+    "url": "https://cdn.modrinth.com/data/82uI0waE/versions/PDdCdSIy/mob-heads-v5.4.4.jar",
+    "sha512": "a21ca52175923e07c01ecbcee0fb6e33e30058dd75d39bd1ee07e7fd24e6afad29989ed443429df8e7348653352914e8e53dd2df86ba9c20d048be0ef5200ba8"
+  },
+  "v5.4.5+mod": {
+    "versionId": "5K6qlqgT",
+    "gameVersions": [
+      "26.3"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-28T14:42:28.113682Z",
+    "filename": "mob-heads-v5.4.5.jar",
+    "url": "https://cdn.modrinth.com/data/82uI0waE/versions/5K6qlqgT/mob-heads-v5.4.5.jar",
+    "sha512": "095a60780ee9f57c155988ddfe84a7fbb3e334018ec4d7820edb19c68fc2b62b281a7f1a8e1435e122fe85f2e8c54e52f06c5ee08ad8c3f44c27def1360a5ffe"
   }
 }
