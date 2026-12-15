@@ -36,14 +36,26 @@
   "1.10.0+26.3-rc-1": {
     "versionId": "B3ImypFi",
     "gameVersions": [
-      "26.3-rc-1",
-      "26.3"
+      "26.3",
+      "26.3-rc-1"
     ],
     "versionType": "release",
     "datePublished": "2026-09-12T12:23:24.392220Z",
     "filename": "ouch-1.10.0+26.3-rc-1.jar",
     "url": "https://cdn.modrinth.com/data/nbxqFJCy/versions/B3ImypFi/ouch-1.10.0%2B26.3-rc-1.jar",
     "sha512": "9088553f3ca81326fe7781b241217285f1ccba66ed538fe3b13c1f4a24ec7f716c1bdbceb27e683a3b12ed8ff63d0cf1139fb1483b4e694382d9a934b9f8aff0"
+  },
+  "1.11.0+26.4-rc-2": {
+    "versionId": "nfDtnh1P",
+    "gameVersions": [
+      "26.4-rc-2",
+      "26.4"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-07T20:05:55.191178Z",
+    "filename": "ouch-1.11.0+26.4-rc-2.jar",
+    "url": "https://cdn.modrinth.com/data/nbxqFJCy/versions/nfDtnh1P/ouch-1.11.0%2B26.4-rc-2.jar",
+    "sha512": "39834f0d93947624598dc326a97873feea6e7707398d36d32186e8efb9147b23bd050b67bcf8ca96652be886cd7da7cf1117fc10f8af49669f5f46a19e52dce7"
   },
   "1.2.0+1.21.3": {
     "versionId": "wD9wH2Mm",
@@ -59,8 +71,8 @@
   "1.3.0+1.21.4-rc3": {
     "versionId": "4vzyOqqA",
     "gameVersions": [
-      "1.21.4-rc3",
-      "1.21.4"
+      "1.21.4",
+      "1.21.4-rc3"
     ],
     "versionType": "release",
     "datePublished": "2024-11-30T19:50:01.578874Z",
@@ -107,9 +119,9 @@
   "1.6.0+1.21.9-rc1": {
     "versionId": "GVsqCGGi",
     "gameVersions": [
-      "1.21.9-rc1",
+      "1.21.10",
       "1.21.9",
-      "1.21.10"
+      "1.21.9-rc1"
     ],
     "versionType": "release",
     "datePublished": "2025-09-30T07:44:11.293850Z",

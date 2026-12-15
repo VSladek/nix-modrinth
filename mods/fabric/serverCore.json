@@ -399,8 +399,8 @@
   "1.5.14+1.21.9": {
     "versionId": "TTQGy6U8",
     "gameVersions": [
-      "1.21.9",
-      "1.21.10"
+      "1.21.10",
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2025-10-05T12:51:06.511422Z",
@@ -542,6 +542,17 @@
     "url": "https://cdn.modrinth.com/data/4WWQxlQP/versions/LCG1Bm84/servercore-fabric-1.5.20%2B26.3.jar",
     "sha512": "abe1f806ea587971faf7de826e18b07314a4a9e690f64a4c3a54e7f61c3e6f4792633b13a917252bd8de154cec39da6619110d83799cf533450c5b4cac7a8448"
   },
+  "1.5.21+26.3": {
+    "versionId": "YNdFPSov",
+    "gameVersions": [
+      "26.3"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-19T16:38:42.612031Z",
+    "filename": "servercore-fabric-1.5.21+26.3.jar",
+    "url": "https://cdn.modrinth.com/data/4WWQxlQP/versions/YNdFPSov/servercore-fabric-1.5.21%2B26.3.jar",
+    "sha512": "6d12803a0d42eb619ac3bbd4b6eab7fc585e3ab9cadf32cee4656c8326a25f110e9952fc59b1356d55b3a252d6e61cf5d983207a0480322580cd4287e536d28e"
+  },
   "1.5.3+1.20.6": {
     "versionId": "uTyB6Mjt",
     "gameVersions": [
@@ -642,5 +653,16 @@
     "filename": "servercore-fabric-1.5.9+1.21.5.jar",
     "url": "https://cdn.modrinth.com/data/4WWQxlQP/versions/whVgWjOT/servercore-fabric-1.5.9%2B1.21.5.jar",
     "sha512": "ebfc420a21fe3d93439478a0522e34dbc4e522ba97e8257807f89dbd194531a7bd280ad2f52d1b28b716f538110f3173fe3e0f4bcdcde5fe8fa27024c6349b8c"
+  },
+  "1.6.0+26.4": {
+    "versionId": "2ZZwxbRN",
+    "gameVersions": [
+      "26.4"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-08T21:05:34.841631Z",
+    "filename": "servercore-fabric-1.6.0+26.4.jar",
+    "url": "https://cdn.modrinth.com/data/4WWQxlQP/versions/2ZZwxbRN/servercore-fabric-1.6.0%2B26.4.jar",
+    "sha512": "342cb7acf5784e395edb756779308a0b9a6a17a4fdd8f7572a5a611492264ad26069de6abcca506aa09983f12274f9cc39db242ffb4b63e5aec435c64d48b069"
   }
 }
