@@ -1333,5 +1333,60 @@
     "filename": "lithium-fabric-0.26.2+mc26.3.jar",
     "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/xS0Q8LSi/lithium-fabric-0.26.2%2Bmc26.3.jar",
     "sha512": "4d7fee66132eedc71feab9390b92c95d7058edbdad0fecfac1d836a2950b97a7ca463afbede61c7ef361ce65e1f927ab9e89dde5bf2e0e0ce486afb5c5dbee40"
+  },
+  "mc26.3-0.26.3-fabric": {
+    "versionId": "fWv5bnZk",
+    "gameVersions": [
+      "26.3"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-10-28T22:31:14.497352Z",
+    "filename": "lithium-fabric-0.26.3+mc26.3.jar",
+    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/fWv5bnZk/lithium-fabric-0.26.3%2Bmc26.3.jar",
+    "sha512": "2ca92fb530135d2baddf0ba4cc4f93976234876a38c4aa02b487b2552400f005afcfbeebf5373fb4396fe2020537a42d7597b8da5a52b904355ef51d5fef07ad"
+  },
+  "mc26.3-0.26.4-fabric": {
+    "versionId": "Lal8mJGR",
+    "gameVersions": [
+      "26.3"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-19T17:19:43.055881Z",
+    "filename": "lithium-fabric-0.26.4+mc26.3.jar",
+    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Lal8mJGR/lithium-fabric-0.26.4%2Bmc26.3.jar",
+    "sha512": "033f85813b0bcafe848a55dd741b9b1a30685dcdf774a922507bf63716b16bfd0fc12856ffc4ca3c76a36f6dc73310a7dfdc4b6dc9e35c21a4482627b1d30b85"
+  },
+  "mc26.3-0.26.5-fabric": {
+    "versionId": "rdd6X1L9",
+    "gameVersions": [
+      "26.3"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-06T14:50:52.589293Z",
+    "filename": "lithium-fabric-0.26.5+mc26.3.jar",
+    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/rdd6X1L9/lithium-fabric-0.26.5%2Bmc26.3.jar",
+    "sha512": "291b058673d634dca6cc64c1342923e75dfe9764e51ce82b778563f80627cf750510c2834cfa0480cfbb7d5b5b409627c27cc3113963955138caedb2e305d80f"
+  },
+  "mc26.3-0.26.6-fabric": {
+    "versionId": "W9og9eYF",
+    "gameVersions": [
+      "26.3"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-08T12:37:20.833152Z",
+    "filename": "lithium-fabric-0.26.6+mc26.3.jar",
+    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/W9og9eYF/lithium-fabric-0.26.6%2Bmc26.3.jar",
+    "sha512": "4c607a6088867b424d3b1ada329dc073090c617f85ca4eb8311bf415e57a499d4c0b02d6fbe3a54cadbe57b36cca6e16871371982dc4316bf37075fa95558403"
+  },
+  "mc26.4-0.27.0-fabric": {
+    "versionId": "TeGISspc",
+    "gameVersions": [
+      "26.4"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-08T16:30:23.991630Z",
+    "filename": "lithium-fabric-0.27.0+mc26.4.jar",
+    "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/TeGISspc/lithium-fabric-0.27.0%2Bmc26.4.jar",
+    "sha512": "1d0913abd81d71841010208f813e9c641a3072ee85a28f2fedc10138ac83d4a395270b624f7157431d31f73bfe2207c367ac82aa436963a62c0e69ed40ede0d6"
   }
 }

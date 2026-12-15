@@ -505,8 +505,8 @@
   "7.3.17-beta-01": {
     "versionId": "2tP5pnh1",
     "gameVersions": [
-      "1.21.9",
-      "1.21.10"
+      "1.21.10",
+      "1.21.9"
     ],
     "versionType": "beta",
     "datePublished": "2025-10-07T08:38:18.830851Z",
@@ -829,5 +829,16 @@
     "filename": "worldedit-mod-7.4.6-beta-02.jar",
     "url": "https://cdn.modrinth.com/data/1u6JkXh5/versions/E7sbeRFx/worldedit-mod-7.4.6-beta-02.jar",
     "sha512": "f7de9f7658319f38a9d0211a2592c91d412e98599d1ff378968509ccf0aa8f1ce7ab7e669f5c866552676d2a7a23d3cfdd16b54ee1a50d22c14fce8cfa30bba7"
+  },
+  "7.4.7-beta-01": {
+    "versionId": "Fgorsc3u",
+    "gameVersions": [
+      "26.4"
+    ],
+    "versionType": "beta",
+    "datePublished": "2026-12-13T03:40:37.539644Z",
+    "filename": "worldedit-mod-7.4.7-beta-01.jar",
+    "url": "https://cdn.modrinth.com/data/1u6JkXh5/versions/Fgorsc3u/worldedit-mod-7.4.7-beta-01.jar",
+    "sha512": "f7c8faf714137169540b0df4e81c8fa4b2220e8836de57649e4b50e6d308534b809f79225bacbf98685d1ca15997d0309d2a82c8c11cc064a7e0e2968a61bd3e"
   }
 }
