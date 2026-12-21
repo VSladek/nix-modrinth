@@ -133,9 +133,9 @@
   "0.2.10": {
     "versionId": "O9LmWYR7",
     "gameVersions": [
-      "1.21.9",
       "1.21.10",
-      "1.21.11"
+      "1.21.11",
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2025-10-05T19:06:22.210926Z",
@@ -280,5 +280,16 @@
     "filename": "krypton-0.3.2.jar",
     "url": "https://cdn.modrinth.com/data/fQEb0iXm/versions/UugdIYJw/krypton-0.3.2.jar",
     "sha512": "d1d57ebd41395b75b01f130cd9503eb8d208212424a399ff9f367f50be8fbc1c6472442b33c686e777c3148f6a609520e8fb732c755157c358cb207fd4d1123a"
+  },
+  "0.3.3": {
+    "versionId": "2nI9XGAq",
+    "gameVersions": [
+      "26.4"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-10T05:57:41.102958Z",
+    "filename": "krypton-0.3.3.jar",
+    "url": "https://cdn.modrinth.com/data/fQEb0iXm/versions/2nI9XGAq/krypton-0.3.3.jar",
+    "sha512": "bc716c934419c7aef55d5d421332cfa7714f371d56ccbf99924f7448e2c2948d43c959e2eb4fb76d4f1adea3e6838e46090f2ef0d5e32af7fddce16b8359c45f"
   }
 }
