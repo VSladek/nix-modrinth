@@ -315,8 +315,8 @@
   "1.4.51": {
     "versionId": "kkEljQ4R",
     "gameVersions": [
-      "1.21.9",
-      "1.21.10"
+      "1.21.10",
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2025-10-05T10:40:23.258963Z",
@@ -327,8 +327,8 @@
   "1.4.52": {
     "versionId": "F3FNq8Q9",
     "gameVersions": [
-      "1.21.9",
-      "1.21.10"
+      "1.21.10",
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2025-12-22T10:42:51.034317Z",
@@ -371,6 +371,44 @@
     "url": "https://cdn.modrinth.com/data/fALzjamp/versions/DCgX52a5/Chunky-Fabric-1.4.58.jar",
     "sha512": "82edc03802bf1796c2e0e9ca11ea8eb7b8753b9f5c4107350786258de6349935f6827e585134500b3c42924f3f8cd32e46d1c1f460b01affd6ae23ed0fbc1025"
   },
+  "1.5.116": {
+    "versionId": "4TTPJJVn",
+    "gameVersions": [
+      "26.1",
+      "26.1.1",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-12T08:46:12.865999Z",
+    "filename": "Chunky-Fabric-1.5.116.jar",
+    "url": "https://cdn.modrinth.com/data/fALzjamp/versions/4TTPJJVn/Chunky-Fabric-1.5.116.jar",
+    "sha512": "63d783de4a623302d058c246a9e4c73ad4272554283d97a2f6e3c0c9e6d65cf680f01922120846f4a0a5ef1d2650e43e26292c33d225651e0dc8c66f42a5a44e"
+  },
+  "1.5.120": {
+    "versionId": "TixXfsPc",
+    "gameVersions": [
+      "26.4"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-12T09:13:54.131914Z",
+    "filename": "Chunky-Fabric-1.5.120.jar",
+    "url": "https://cdn.modrinth.com/data/fALzjamp/versions/TixXfsPc/Chunky-Fabric-1.5.120.jar",
+    "sha512": "a851c730b1b7bcbbd7a15c67acad6ad4fd7033831bdac95b84f0b59b8f44c7e1a5717fc3c1d4d86e917264d94ddbb8ac3040ef938c805883c5a8e66f43085da3"
+  },
+  "1.5.123": {
+    "versionId": "bxJB76HB",
+    "gameVersions": [
+      "26.4",
+      "26.4.1"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-18T23:24:56.031868Z",
+    "filename": "Chunky-Fabric-1.5.123.jar",
+    "url": "https://cdn.modrinth.com/data/fALzjamp/versions/bxJB76HB/Chunky-Fabric-1.5.123.jar",
+    "sha512": "adb09d4569c920da284b905524ea04b0934d46ef7f24cbe2cf8a6cf0dd9baf104d2ecbe20f1f3d1f691a9bf1fd37e92d2294b95aa9644c404296bfbd2e1ef470"
+  },
   "1.5.3": {
     "versionId": "4Eotm6ov",
     "gameVersions": [
@@ -385,5 +423,20 @@
     "filename": "Chunky-Fabric-1.5.3.jar",
     "url": "https://cdn.modrinth.com/data/fALzjamp/versions/4Eotm6ov/Chunky-Fabric-1.5.3.jar",
     "sha512": "b83bfe7b218d0aa6232af977ae741dc1f82b10e50cd12bb759f65cf416b8b62beccb543e587ef0b9670abe03815660f8e091bc6823624d65cf07300571573516"
+  },
+  "1.5.66": {
+    "versionId": "86FKD9qx",
+    "gameVersions": [
+      "26.1",
+      "26.1.1",
+      "26.1.2",
+      "26.2",
+      "26.3"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-11-04T03:02:04.095140Z",
+    "filename": "Chunky-Fabric-1.5.66.jar",
+    "url": "https://cdn.modrinth.com/data/fALzjamp/versions/86FKD9qx/Chunky-Fabric-1.5.66.jar",
+    "sha512": "6f0323daa69d61bd3b3fbe9d8b713664d9b7c69182183f8dcff6362b43783639778a96e32215dbfd329588f06b60a5d93656dbb1d391c660db203482aa972d5e"
   }
 }

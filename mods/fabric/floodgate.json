@@ -421,8 +421,8 @@
   "2.2.6-b49": {
     "versionId": "9LkTMF9C",
     "gameVersions": [
-      "1.21.9",
-      "1.21.10"
+      "1.21.10",
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2025-10-05T12:48:31.426723Z",
@@ -433,8 +433,8 @@
   "2.2.6-b51": {
     "versionId": "QFAMeMNB",
     "gameVersions": [
-      "1.21.9",
-      "1.21.10"
+      "1.21.10",
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2025-11-01T16:17:05.726046Z",
@@ -555,5 +555,38 @@
     "filename": "Floodgate-Fabric-2.2.7-b69.jar",
     "url": "https://cdn.modrinth.com/data/bWrNNfkb/versions/m9eO07Zi/Floodgate-Fabric-2.2.7-b69.jar",
     "sha512": "9185fc96c0f301ee0867d83065c210277062ad3d1536e9d4231263fa32ed3223d008268c48de9e00f0e9a2240a2c45c438934d01efa40b1b523b0d072eb322d5"
+  },
+  "2.2.8-b70": {
+    "versionId": "3p5qI8tY",
+    "gameVersions": [
+      "26.4"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-16T15:09:43.231989Z",
+    "filename": "Floodgate-Fabric-2.2.8-b70.jar",
+    "url": "https://cdn.modrinth.com/data/bWrNNfkb/versions/3p5qI8tY/Floodgate-Fabric-2.2.8-b70.jar",
+    "sha512": "9c39bfb79bbdd2921a28d078a4905218ea05f021b6dc3c0e53017762351080c54dd63821b88c891a44d2254f1297a2d741b06bb4f3680e846799e2258dd0dde9"
+  },
+  "2.2.8-b71": {
+    "versionId": "NTbtjqFw",
+    "gameVersions": [
+      "26.4.1"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-18T13:18:04.789614Z",
+    "filename": "Floodgate-Fabric-2.2.8-b71.jar",
+    "url": "https://cdn.modrinth.com/data/bWrNNfkb/versions/NTbtjqFw/Floodgate-Fabric-2.2.8-b71.jar",
+    "sha512": "8d3b121a82043056f6fc3f9dd7cb08024526bbd13d5185905d4c4bc522cab9feca344c3e9f871af943811ccbdd92255363a7d901762045495d95c26e6377231a"
+  },
+  "2.2.8-b72": {
+    "versionId": "B2A3nP6t",
+    "gameVersions": [
+      "26.4.1"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-19T19:09:57.934882Z",
+    "filename": "Floodgate-Fabric-2.2.8-b72.jar",
+    "url": "https://cdn.modrinth.com/data/bWrNNfkb/versions/B2A3nP6t/Floodgate-Fabric-2.2.8-b72.jar",
+    "sha512": "3e463c8dc49a75bdeedd7dbc11127db9328b0e6a11cec0cc27a3a9fb2af9835383ca24cbb72b4fe7b483bd884e9654eaba4122e0a7e41e93ca6797e73e6f21d8"
   }
 }

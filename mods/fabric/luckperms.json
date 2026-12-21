@@ -347,8 +347,8 @@
   "v5.5.17-fabric": {
     "versionId": "rGOrpVtr",
     "gameVersions": [
-      "1.21.9",
-      "1.21.10"
+      "1.21.10",
+      "1.21.9"
     ],
     "versionType": "release",
     "datePublished": "2025-10-11T12:15:01.057900Z",
@@ -468,5 +468,16 @@
     "filename": "LuckPerms-Fabric-5.5.9.jar",
     "url": "https://cdn.modrinth.com/data/Vebnzrzj/versions/WBIpgXZQ/LuckPerms-Fabric-5.5.9.jar",
     "sha512": "773bb9d7e4da2faa3e0856336b4b8aa08f503cae148c9a8dd7cf10528b44a3d1e3001626489739ea88bb7fb6cf07c1732999c6e560e5845894bdbaf1d2c0911d"
+  },
+  "v5.5.95-fabric": {
+    "versionId": "PAvmRw2e",
+    "gameVersions": [
+      "26.4"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-10T20:30:10.395991Z",
+    "filename": "LuckPerms-Fabric-5.5.95.jar",
+    "url": "https://cdn.modrinth.com/data/Vebnzrzj/versions/PAvmRw2e/LuckPerms-Fabric-5.5.95.jar",
+    "sha512": "9c954961507ad2829413caf5efe72ac165e5ef17a5614b80e2f8c143270e00790349eeca109cf15e39f2f0e983f150daafa4d322216efaa735bb3eba03d97f5e"
   }
 }

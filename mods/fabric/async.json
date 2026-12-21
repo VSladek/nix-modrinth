@@ -1302,8 +1302,8 @@
   "0.1.8+alpha.1-1.21.10": {
     "versionId": "jW2W1uoQ",
     "gameVersions": [
-      "1.21.9",
-      "1.21.10"
+      "1.21.10",
+      "1.21.9"
     ],
     "versionType": "alpha",
     "datePublished": "2025-10-12T18:04:09.336482Z",
@@ -1350,8 +1350,8 @@
   "0.2.0+alpha-1.21.10": {
     "versionId": "N5cXcG5o",
     "gameVersions": [
-      "1.21.9",
-      "1.21.10"
+      "1.21.10",
+      "1.21.9"
     ],
     "versionType": "alpha",
     "datePublished": "2026-02-23T17:39:15.202664Z",
@@ -1512,5 +1512,75 @@
     "filename": "async-fabric-0.2.5+alpha-26.3.jar",
     "url": "https://cdn.modrinth.com/data/vEC2jm6I/versions/gcduhoHv/async-fabric-0.2.5%2Balpha-26.3.jar",
     "sha512": "dc7662973c1493ccd29ccf390583192bc49d33782dfd5245002427d160a2752fb6b4b09e9e1c7a3dd0f3f373454ed0ea4f9ae9a23752994dcb389662506489dc"
+  },
+  "0.2.6+alpha-26.1.2": {
+    "versionId": "16hf9TPj",
+    "gameVersions": [
+      "26.1",
+      "26.1.1",
+      "26.1.2"
+    ],
+    "versionType": "alpha",
+    "datePublished": "2026-11-21T16:01:01.501176Z",
+    "filename": "async-fabric-0.2.6+alpha-26.1.2.jar",
+    "url": "https://cdn.modrinth.com/data/vEC2jm6I/versions/16hf9TPj/async-fabric-0.2.6%2Balpha-26.1.2.jar",
+    "sha512": "d7d1bed93e6e30a7964f4fe03cd2bc6fddf885a8f41e0b551a295cee7b3982408ca71bb21093431ca5434ca8f0c3241692bcdb8eb97f4532e407882f0c03d8d0"
+  },
+  "0.2.6+alpha-26.2": {
+    "versionId": "vdRxE8i1",
+    "gameVersions": [
+      "26.2"
+    ],
+    "versionType": "alpha",
+    "datePublished": "2026-11-21T16:00:42.390241Z",
+    "filename": "async-fabric-0.2.6+alpha-26.2.jar",
+    "url": "https://cdn.modrinth.com/data/vEC2jm6I/versions/vdRxE8i1/async-fabric-0.2.6%2Balpha-26.2.jar",
+    "sha512": "44633f9b10ac6ddd00bc40bc71f431211903af5d20ea941098565afddbf6bcdbac3e22de91109f1a12a433e8855088067ffc1bdf680f5f87631620aa2b27e55e"
+  },
+  "0.2.6+alpha-26.3": {
+    "versionId": "tOQmHb6A",
+    "gameVersions": [
+      "26.3"
+    ],
+    "versionType": "alpha",
+    "datePublished": "2026-11-21T15:59:14.238287Z",
+    "filename": "async-fabric-0.2.6+alpha-26.3.jar",
+    "url": "https://cdn.modrinth.com/data/vEC2jm6I/versions/tOQmHb6A/async-fabric-0.2.6%2Balpha-26.3.jar",
+    "sha512": "0b0d18057bdeec188b1f0f6fc89bbb89e00071a83b693c3372c431cec0a0c32294f50308cb2821557576fc7c6373a533a5cac8cd9aaeb2ecb2aa2ab068f23120"
+  },
+  "0.2.6-hotfix+alpha-26.1.2": {
+    "versionId": "hlLsXKxD",
+    "gameVersions": [
+      "26.1",
+      "26.1.1",
+      "26.1.2"
+    ],
+    "versionType": "alpha",
+    "datePublished": "2026-11-22T17:01:33.105165Z",
+    "filename": "async-fabric-0.2.6-hotfix.jar",
+    "url": "https://cdn.modrinth.com/data/vEC2jm6I/versions/hlLsXKxD/async-fabric-0.2.6-hotfix.jar",
+    "sha512": "71e3e09e09a382b398685cbe22aae418066a0453e48ac1cca7a5e7c69f09c5284f5cc92dd4716a1ec795e2eebca709093ae0ccdc8585a9af5a38e95a0aac72ce"
+  },
+  "0.2.6-hotfix+alpha-26.2": {
+    "versionId": "gW5zHN1C",
+    "gameVersions": [
+      "26.2"
+    ],
+    "versionType": "alpha",
+    "datePublished": "2026-11-22T17:01:51.289409Z",
+    "filename": "async-fabric-0.2.6-hotfix.jar",
+    "url": "https://cdn.modrinth.com/data/vEC2jm6I/versions/gW5zHN1C/async-fabric-0.2.6-hotfix.jar",
+    "sha512": "c1d51b0d895a8a0ef3d6dd7579ad0080c7599575d419d7215c8533c435ce4274b1a97422bbc94b04c4640cb3fa4e763a422efb193f05531dea6b99c0f4808d5e"
+  },
+  "0.2.6-hotfix+alpha-26.3": {
+    "versionId": "5tXWKEUf",
+    "gameVersions": [
+      "26.3"
+    ],
+    "versionType": "alpha",
+    "datePublished": "2026-11-22T17:02:10.485622Z",
+    "filename": "async-fabric-0.2.6-hotfix.jar",
+    "url": "https://cdn.modrinth.com/data/vEC2jm6I/versions/5tXWKEUf/async-fabric-0.2.6-hotfix.jar",
+    "sha512": "2727b9b53da57e76a7013ff50e4e7f48901f38937d9c147328a7adffd3c1d04bb265648e84f9a33013bda4892f49180e552c694becb0dcaf515029b1d3f5b56e"
   }
 }
