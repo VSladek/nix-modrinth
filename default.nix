@@ -39,24 +39,21 @@ let
         })
       ) locks;
 
-      gameVersions = lib.unique (lib.concatMap (e: e.gameVersions) (lib.attrValues locks));
-
       # Keyed by the *escaped* game version, so entries from different mods
       # line up under the same key when merged across a loader's mods below.
-      byGameVersion = lib.filterAttrs (_: v: v != null) (
-        lib.genAttrs (map ourLib.escapeVersion gameVersions) (
-          escapedGv:
-          let
-            matchingByGv = lib.filterAttrs (
-              _: e: lib.any (gv: ourLib.escapeVersion gv == escapedGv) e.gameVersions
-            ) locks;
-          in
-          if matchingByGv == { } then
-            null
-          else
-            byVersion.${ourLib.escapeVersion (ourLib.latestByDate matchingByGv)}
-        )
-      );
+      # One pass over every (version, gameVersion) pair; the attr names need
+      # only that pass, and each value (the newest matching version) is
+      # computed lazily, when that mod is actually picked for that game version.
+      byGameVersion =
+        builtins.zipAttrsWith
+          (_: versions: byVersion.${ourLib.escapeVersion (ourLib.latestByDate (lib.getAttrs versions locks))})
+          (
+            lib.concatLists (
+              lib.mapAttrsToList (
+                version: e: map (gv: { ${ourLib.escapeVersion gv} = version; }) e.gameVersions
+              ) locks
+            )
+          );
     in
     {
       inherit byVersion byGameVersion;
@@ -74,13 +71,15 @@ let
 
       byName = lib.genAttrs modNames (mkModVersions loaderDir);
 
-      allEscapedGameVersions = lib.unique (
-        lib.concatMap (m: lib.attrNames m.byGameVersion) (lib.attrValues byName)
-      );
-
-      byGameVersion = lib.genAttrs allEscapedGameVersions (
-        escapedGv:
-        lib.filterAttrs (_: v: v != null) (lib.mapAttrs (_: m: m.byGameVersion.${escapedGv} or null) byName)
+      # Transpose name -> gv -> drv into gv -> name -> drv without forcing any drv.
+      byGameVersion = builtins.zipAttrsWith (_: builtins.listToAttrs) (
+        lib.mapAttrsToList (
+          name: m:
+          builtins.mapAttrs (_: drv: {
+            inherit name;
+            value = drv;
+          }) m.byGameVersion
+        ) byName
       );
     in
     {
