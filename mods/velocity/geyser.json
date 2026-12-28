@@ -2403,6 +2403,83 @@
     "url": "https://cdn.modrinth.com/data/wKkoqHrH/versions/dC3TQ2lf/Geyser-Velocity.jar",
     "sha512": "ee134782e934ed9d56c4af4a39387120734f80a6ab9a4976d682c58734e81bbb4d9b1ebff19419579da3e5968a00c2193b214adc4643de344aef29dcae7343ca"
   },
+  "2.12.2-b1352": {
+    "versionId": "UMhFdkVF",
+    "gameVersions": [
+      "26.3"
+    ],
+    "versionType": "beta",
+    "datePublished": "2026-12-23T20:11:01.849850Z",
+    "filename": "Geyser-Velocity.jar",
+    "url": "https://cdn.modrinth.com/data/wKkoqHrH/versions/UMhFdkVF/Geyser-Velocity.jar",
+    "sha512": "7706e80bcb4132c4c549b3cada35910ff30b0d5111604cfdc579d82a47f309fbe3c3917b953d35ee115087ca814504ad07d1c6a56f179a38cb1dcf3234d2e04b"
+  },
+  "2.13.0-b1353": {
+    "versionId": "ReB0nnHa",
+    "gameVersions": [
+      "26.4.1"
+    ],
+    "versionType": "beta",
+    "datePublished": "2026-12-25T03:16:00.478779Z",
+    "filename": "Geyser-Velocity.jar",
+    "url": "https://cdn.modrinth.com/data/wKkoqHrH/versions/ReB0nnHa/Geyser-Velocity.jar",
+    "sha512": "6fc0b9229262fa39366edae52c0ecd2ab1c753545d472992f67549caf311789a6804a5a6ca32e2ac7803a6cab100c181cd65eaeab08c78cc56a54391c7175faa"
+  },
+  "2.13.0-b1354": {
+    "versionId": "UP4eUpvs",
+    "gameVersions": [
+      "26.4.1"
+    ],
+    "versionType": "beta",
+    "datePublished": "2026-12-25T04:33:59.102943Z",
+    "filename": "Geyser-Velocity.jar",
+    "url": "https://cdn.modrinth.com/data/wKkoqHrH/versions/UP4eUpvs/Geyser-Velocity.jar",
+    "sha512": "724b4489191d056256cbaafd113e2d33a1f0923190d44ad1e8d70a543f6559362607136b192d7c1124af76a407b033021df765210f57882d4cbc62dc790565c2"
+  },
+  "2.13.0-b1355": {
+    "versionId": "vSo9KsMX",
+    "gameVersions": [
+      "26.4.1"
+    ],
+    "versionType": "beta",
+    "datePublished": "2026-12-26T01:21:31.336966Z",
+    "filename": "Geyser-Velocity.jar",
+    "url": "https://cdn.modrinth.com/data/wKkoqHrH/versions/vSo9KsMX/Geyser-Velocity.jar",
+    "sha512": "535c244d480518e5159690a7fa4a876f9fc8c4e7b5ff68142c98fc25d5e45197a34c647b0c56acba5c3dded974e06b1961d29ff132ad60c7537986ccdecc3995"
+  },
+  "2.13.0-b1356": {
+    "versionId": "LxuswXjF",
+    "gameVersions": [
+      "26.4.1"
+    ],
+    "versionType": "beta",
+    "datePublished": "2026-12-26T02:22:23.059809Z",
+    "filename": "Geyser-Velocity.jar",
+    "url": "https://cdn.modrinth.com/data/wKkoqHrH/versions/LxuswXjF/Geyser-Velocity.jar",
+    "sha512": "b40753d672581d1f269dcc7a3f5bccf93da7c42bd05ca511c26f3dd640bbe19a6485c5f3c66dfde19edf7b628688db5edd263198246f57bc116cc6c827285b64"
+  },
+  "2.13.0-b1357": {
+    "versionId": "7rR4UmMq",
+    "gameVersions": [
+      "26.4.1"
+    ],
+    "versionType": "beta",
+    "datePublished": "2026-12-26T03:11:11.609691Z",
+    "filename": "Geyser-Velocity.jar",
+    "url": "https://cdn.modrinth.com/data/wKkoqHrH/versions/7rR4UmMq/Geyser-Velocity.jar",
+    "sha512": "7f5102242a7ca94c7a37c7e10800ed1835802f0853a0837721816b9ded826971ae71cff5d18c0d5e09546a2ff9b88f65f347fb6324bdea26fd9d6551ad1d3cd5"
+  },
+  "2.13.0-b1358": {
+    "versionId": "gFFiOwts",
+    "gameVersions": [
+      "26.4.1"
+    ],
+    "versionType": "beta",
+    "datePublished": "2026-12-26T23:03:32.010364Z",
+    "filename": "Geyser-Velocity.jar",
+    "url": "https://cdn.modrinth.com/data/wKkoqHrH/versions/gFFiOwts/Geyser-Velocity.jar",
+    "sha512": "490daa5b34bb4770f9fae654e351534f2f2c20d5fd39834a9d3c4c78a530b3cf12bd63df8a6fe679091194b46e402fa0c3dbaf818bf3c03ec220c6e7ebad4a44"
+  },
   "2.4.0-SNAPSHOT-567": {
     "versionId": "Kd9qAqVG",
     "gameVersions": [

@@ -330,5 +330,16 @@
     "filename": "tab-list-fabric-2.4.0+mc26.4.jar",
     "url": "https://cdn.modrinth.com/data/9J38edBm/versions/695AAQe1/tab-list-fabric-2.4.0%2Bmc26.4.jar",
     "sha512": "076e28ea175c584628a367a409ed60cbd147878324f044976c84fca9794aad3b4c81982cf98c570d62f5f4c9e97dadc3abf4fb9f5d0c724ff45fa74722e4f3cf"
+  },
+  "2.4.1+26.4.1-fabric": {
+    "versionId": "DFuZxniL",
+    "gameVersions": [
+      "26.4.1"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-23T20:58:09.983476Z",
+    "filename": "tab-list-fabric-2.4.1+mc26.4.1.jar",
+    "url": "https://cdn.modrinth.com/data/9J38edBm/versions/DFuZxniL/tab-list-fabric-2.4.1%2Bmc26.4.1.jar",
+    "sha512": "7eeef3f0dec504922a3613863020984d2ec17011955cd5c75a60fb22895d5930f76ca67be4720d9242e677e63ede3efea44fd4f714f748decd8c6dcbc0e6155e"
   }
 }

@@ -265,6 +265,18 @@
     "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/Sfi1IoBO/spark-1.10.201-fabric.jar",
     "sha512": "8051d46698167b33b3d5ae1bb9441ef4f546654d89807236660ee6f72976700df5cbd2b4720d40b227e73a2cfb13b3158685556344d8037f80ba6a7720864789"
   },
+  "1.10.203-fabric": {
+    "versionId": "oFdLOql0",
+    "gameVersions": [
+      "26.4",
+      "26.4.1"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-23T21:04:56.172299Z",
+    "filename": "spark-1.10.203-fabric.jar",
+    "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/oFdLOql0/spark-1.10.203-fabric.jar",
+    "sha512": "c30c03a97c2ddb2d7fda467d3f74f200477491fd031f047eebc1263cc4482b55b15e16a14312e38a693e14333f1e118ad3083e00134967537f1bb6c000e845d7"
+  },
   "1.10.29-fabric": {
     "versionId": "1K3xO8TS",
     "gameVersions": [

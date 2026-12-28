@@ -3971,6 +3971,83 @@
     "url": "https://cdn.modrinth.com/data/wKkoqHrH/versions/lynfGtak/Geyser-Fabric-2.12.2-b1350.jar",
     "sha512": "32a69aec6cdc99e45bcd2c40863a103878f6f06a5e5b3633325afe0ae0dd5cc84207952b6ae901db345d0c59db4eb788969d029095d47152f5427043acae1773"
   },
+  "2.12.2-b1352": {
+    "versionId": "IxhxsJW9",
+    "gameVersions": [
+      "26.3"
+    ],
+    "versionType": "beta",
+    "datePublished": "2026-12-23T20:10:47.463156Z",
+    "filename": "Geyser-Fabric-2.12.2-b1352.jar",
+    "url": "https://cdn.modrinth.com/data/wKkoqHrH/versions/IxhxsJW9/Geyser-Fabric-2.12.2-b1352.jar",
+    "sha512": "af93af473a6b3aeae0eeb8d1bf508868461b5fd9df72de6a2875c80ddc977b51dd22a906ee6cb60dab67c471182048dd559cc65dc14a7aaef3c0249d247d68bb"
+  },
+  "2.13.0-b1353": {
+    "versionId": "ZrTeP8vl",
+    "gameVersions": [
+      "26.4.1"
+    ],
+    "versionType": "beta",
+    "datePublished": "2026-12-25T03:15:50.613756Z",
+    "filename": "Geyser-Fabric-2.13.0-b1353.jar",
+    "url": "https://cdn.modrinth.com/data/wKkoqHrH/versions/ZrTeP8vl/Geyser-Fabric-2.13.0-b1353.jar",
+    "sha512": "919d65c1943eefe6659829f80304b354d9a97b333b10270443682c25d5869344750e4c315dcd5cab8b1bb5c2806e0b9e83cbd8bc475fb6c09416affc8a811bcf"
+  },
+  "2.13.0-b1354": {
+    "versionId": "4g2GAPIu",
+    "gameVersions": [
+      "26.4.1"
+    ],
+    "versionType": "beta",
+    "datePublished": "2026-12-25T04:33:48.021463Z",
+    "filename": "Geyser-Fabric-2.13.0-b1354.jar",
+    "url": "https://cdn.modrinth.com/data/wKkoqHrH/versions/4g2GAPIu/Geyser-Fabric-2.13.0-b1354.jar",
+    "sha512": "e9315276f7b21942498f8d57b76abed73f2fec491ae5e09c2f49e1ed200ac6b431c0a579aa823c1db5cef9857f24f2b04c6bf8f9c2c3dc6dc7fe381eb898a2d1"
+  },
+  "2.13.0-b1355": {
+    "versionId": "ECuHW2uz",
+    "gameVersions": [
+      "26.4.1"
+    ],
+    "versionType": "beta",
+    "datePublished": "2026-12-26T01:21:22.086324Z",
+    "filename": "Geyser-Fabric-2.13.0-b1355.jar",
+    "url": "https://cdn.modrinth.com/data/wKkoqHrH/versions/ECuHW2uz/Geyser-Fabric-2.13.0-b1355.jar",
+    "sha512": "6f6840102ffd389f937b890befcf5a716d8d15f6cf78f8fe66a1b1bc5b0e4fe9d519314d44d3b3b80367d9cdcc0f05a75a1a1647ea1c4715875a387f9ab25e70"
+  },
+  "2.13.0-b1356": {
+    "versionId": "cpjty3zj",
+    "gameVersions": [
+      "26.4.1"
+    ],
+    "versionType": "beta",
+    "datePublished": "2026-12-26T02:22:12.379399Z",
+    "filename": "Geyser-Fabric-2.13.0-b1356.jar",
+    "url": "https://cdn.modrinth.com/data/wKkoqHrH/versions/cpjty3zj/Geyser-Fabric-2.13.0-b1356.jar",
+    "sha512": "08a8d586bd919c5dcfb8db50677e512a1cf738ab2b3da0a722c9f80ae2a758fa5437ee31f3d80096a1143e79306c649c0d888d55f1e77ff61634408c1a3e83cc"
+  },
+  "2.13.0-b1357": {
+    "versionId": "XeDSoD9k",
+    "gameVersions": [
+      "26.4.1"
+    ],
+    "versionType": "beta",
+    "datePublished": "2026-12-26T03:11:01.023478Z",
+    "filename": "Geyser-Fabric-2.13.0-b1357.jar",
+    "url": "https://cdn.modrinth.com/data/wKkoqHrH/versions/XeDSoD9k/Geyser-Fabric-2.13.0-b1357.jar",
+    "sha512": "5c19ee02229f31cfab62a3502c5275779b6e0f67a344c50389b8e3b984b65267fe234e46f7bfaec5957590c9ecb62aa35c5bf4681e3c75d78055a04c9703eef2"
+  },
+  "2.13.0-b1358": {
+    "versionId": "M4kyuLNF",
+    "gameVersions": [
+      "26.4.1"
+    ],
+    "versionType": "beta",
+    "datePublished": "2026-12-26T23:03:20.337097Z",
+    "filename": "Geyser-Fabric-2.13.0-b1358.jar",
+    "url": "https://cdn.modrinth.com/data/wKkoqHrH/versions/M4kyuLNF/Geyser-Fabric-2.13.0-b1358.jar",
+    "sha512": "cf641717c6103a1c49428b87de3a9e972ff2ac44f2dd4171e84695adfdca7a8ffff4c4136f89c7f29a7a56878886c5b9db45cbf68c03e07fe72921ca4886bcac"
+  },
   "2.2.0-SNAPSHOT-256": {
     "versionId": "zewbHiry",
     "gameVersions": [

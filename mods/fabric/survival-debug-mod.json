@@ -158,5 +158,20 @@
     "filename": "survival-debug-mod-1.2.3+26.1.2.jar",
     "url": "https://cdn.modrinth.com/data/9rVMDWPD/versions/b3BH4xII/survival-debug-mod-1.2.3%2B26.1.2.jar",
     "sha512": "a671ca34f13d6cbdb40e82211468020d25ccc446a04b3adad356d42ba923ca46abac5657c161cf0c9df7aca7883a39790701e5cdbd7e3fe872e6e922b7863a61"
+  },
+  "1.2.4+26.4.1": {
+    "versionId": "WIECNjRO",
+    "gameVersions": [
+      "26.4.1",
+      "26.4",
+      "26.3",
+      "26.2",
+      "26.1.2"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-23T13:09:41.449009Z",
+    "filename": "survival-debug-mod-1.2.4+26.4.1.jar",
+    "url": "https://cdn.modrinth.com/data/9rVMDWPD/versions/WIECNjRO/survival-debug-mod-1.2.4%2B26.4.1.jar",
+    "sha512": "1d5bd2feabb6aab666891ac9ac6f20725d4494351e8f1eb9bd0409953772b28538e24d82b272ca7e385cfb294d7788888fc0c8e022d12df482f7bb8dd3d507b2"
   }
 }
