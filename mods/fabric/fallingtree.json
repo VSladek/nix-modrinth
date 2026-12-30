@@ -2683,6 +2683,17 @@
     "url": "https://cdn.modrinth.com/data/Fb4jn8m6/versions/8YOlhIMx/FallingTree-26.4.1-25.jar",
     "sha512": "d5693a958b0498337840e0a49e304874c6b78376797ced2efbb2804f61d24966180d60b98792e269e6efd5492ae6d37e425b940f6ad7b659cbcda5ea3b9b1d98"
   },
+  "26.4.1-26.4.1.2": {
+    "versionId": "PSRv4vFM",
+    "gameVersions": [
+      "26.4.1"
+    ],
+    "versionType": "release",
+    "datePublished": "2026-12-21T21:40:30.290273Z",
+    "filename": "FallingTree-26.4.1-25.jar",
+    "url": "https://cdn.modrinth.com/data/Fb4jn8m6/versions/PSRv4vFM/FallingTree-26.4.1-25.jar",
+    "sha512": "c3bfcaf23c4f3e8290240b0acdc76837b8bba01bcb4c44dbd00f95bce62d68c58e8ea09e843fa6cc63d59146076f859d4b7cd6ae8e14db7f5810bf1bf1a5fe59"
+  },
   "3.11.3": {
     "versionId": "NF3wLCFV",
     "gameVersions": [
