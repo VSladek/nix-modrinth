@@ -7253,6 +7253,17 @@
     "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/EvkQdUa2/c2me-fabric-mc26.1.2-0.4.0-alpha.0.78.jar",
     "sha512": "425ee9377ff97e7cd580e2580021e8dd29c8a9b78e0a0e7dfc7d8d8b9cf798b763af022633a396ec4395c64af167d578abab4d0488bee9bb98db77b314972907"
   },
+  "0.4.0-alpha.0.84+26.1.2": {
+    "versionId": "D6ABDldg",
+    "gameVersions": [
+      "26.1.2"
+    ],
+    "versionType": "alpha",
+    "datePublished": "2026-12-23T15:11:53.729868Z",
+    "filename": "c2me-fabric-mc26.1.2-0.4.0-alpha.0.84.jar",
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/D6ABDldg/c2me-fabric-mc26.1.2-0.4.0-alpha.0.84.jar",
+    "sha512": "8590f1612def628b8040419603a4d3af51c267ef408ed296e198210ef92444528075e23048f0106a8a30b89e2a4224c16127493dc6b1c080a300813e52ac90ef"
+  },
   "0.4.0-alpha.0.9+1.21.1": {
     "versionId": "Lwhnr5Ml",
     "gameVersions": [
@@ -7573,6 +7584,17 @@
     "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/DgZAfcu4/c2me-fabric-mc26.4-snapshot-7-0.4.2-alpha.0.132.jar",
     "sha512": "30f77a5e58e66aa09a56b534e5b3ebff4b3fe0b28478b22fea9a08adf4330b8fb011e1dc96e4067ce9509db83f4414b44dcf39f1680d386d6614b5412e3894bc"
   },
+  "0.4.2-alpha.0.134+26.3": {
+    "versionId": "JlCCrfKD",
+    "gameVersions": [
+      "26.3"
+    ],
+    "versionType": "alpha",
+    "datePublished": "2026-12-23T14:24:51.565869Z",
+    "filename": "c2me-fabric-mc26.3-0.4.2-alpha.0.134.jar",
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/JlCCrfKD/c2me-fabric-mc26.3-0.4.2-alpha.0.134.jar",
+    "sha512": "1212bbb3f9c82ef3357a49200662ab3226410d74462a32d2fc3f6edeb1300dca75d32853ae9edd057f7aa9850ef13fee58b5fd1141d322ab13bcadaad2f08818"
+  },
   "0.4.2-alpha.0.135+26.4-snap-8": {
     "versionId": "fyReexgu",
     "gameVersions": [
@@ -7816,6 +7838,17 @@
     "filename": "c2me-fabric-mc26.4.1-0.4.2-alpha.0.172.jar",
     "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/80g85bW8/c2me-fabric-mc26.4.1-0.4.2-alpha.0.172.jar",
     "sha512": "43facaafd1cb45eb61864c49c7c401ac73b578f999bd1e89e2e6f26bac464db39281e16919c25055b75e545a7a192d487d2df405c120242e4ac315ca9f4369f8"
+  },
+  "0.4.2-alpha.0.175+26.4.1": {
+    "versionId": "vzQuYLE3",
+    "gameVersions": [
+      "26.4.1"
+    ],
+    "versionType": "alpha",
+    "datePublished": "2026-12-22T06:18:15.520112Z",
+    "filename": "c2me-fabric-mc26.4.1-0.4.2-alpha.0.175.jar",
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/vzQuYLE3/c2me-fabric-mc26.4.1-0.4.2-alpha.0.175.jar",
+    "sha512": "d22b27eff03d3350028de4b85aa8df7e16e93653333af8230b9a1e65a01ccfe22ba529c6ee96dcd7711873f400d79f9de2af0981f8f6902e7197b5d9e3c02af0"
   },
   "0.4.2-alpha.0.18+26.2": {
     "versionId": "ZrrJuWws",
@@ -8234,6 +8267,17 @@
     "filename": "c2me-fabric-mc26.3-rc-2-0.4.2-alpha.0.76.jar",
     "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/yLWBY3b7/c2me-fabric-mc26.3-rc-2-0.4.2-alpha.0.76.jar",
     "sha512": "4ab1830db344d00ed9a011be76c8c2d80936a224662f08dbff120ab99235605ecd17e5a9d2bf0c92459af9f2773d8827cf12d60414c3921c89c3c6da8adf935b"
+  },
+  "0.4.2-alpha.0.79+26.2": {
+    "versionId": "AwlLBKzp",
+    "gameVersions": [
+      "26.2"
+    ],
+    "versionType": "alpha",
+    "datePublished": "2026-12-23T14:49:38.684634Z",
+    "filename": "c2me-fabric-mc26.2-0.4.2-alpha.0.79.jar",
+    "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/AwlLBKzp/c2me-fabric-mc26.2-0.4.2-alpha.0.79.jar",
+    "sha512": "8e6fc2f7fccb3891b38131ad15ade825982530902737dacc7b7d241046d885370835352864e8430d1703522420bcf171c2ab79ee0d2aa74daf41b67b86ace9b2"
   },
   "0.4.2-alpha.0.8+26.2": {
     "versionId": "XFuLpTDt",
